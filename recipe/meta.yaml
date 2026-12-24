@@ -3,7 +3,7 @@
 
 package:
   name: r-concaveman
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 48653df177d5f1573dcfdf49438fb7d418e7668f1c66713b4fed153fa51ff2b2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
